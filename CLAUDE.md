@@ -13,7 +13,7 @@ A 3D chemistry explorer for Nathan and Josh. Zoom from a spool of 3D printing fi
 
 - `spec/design-intent.md` - what every page is for in Nathan's words (P lines with tests), the editor pass; read it before changing words, layout or a control. Desktop rules: `spec/desktop-standard.md`.
 - Who and why: `PRODUCT.md`. Look and motion: `DESIGN.md`. v1 build plan and lanes: `plans/build-chemzoom-COMPLETED.md`.
-- `TIMELINE.md`: grep on demand. `open-threads.md`: surfaced at session start.
+- `TIMELINE.md`: grep on demand. Open work: the Cluster Kanban, named at session start.
 
 ## Stack
 
